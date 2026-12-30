@@ -1,0 +1,17 @@
+name,category,value,liability
+Karvy MF,EQUITY,7300000,false
+CAMS MF,EQUITY,3500000,false
+SBI Fixed Deposits,DEBT,5000000,false
+Equate Plus,EQUITY,5000000,false
+Zerodha Stocks,EQUITY,1000000,false
+HDFC Taru Savings Account,CASH,200000,false
+EPF,DEBT,7500000,false
+Monu,DEBT,500000,false
+
+Infinity World,REAL_ESTATE,14000000,false
+Ivana Flat,REAL_ESTATE,10600000,false
+Gold,GOLD,6000000,false
+HDFC Savings Account,CASH,200000,false
+Seltos,OTHER,2000000,false
+UBS projection,OTHER,1800000,false
+UBS Severance,OTHER,5500000,false

@@ -1,0 +1,13 @@
+name,category,value,liability
+Karvy MF,EQUITY,7300000,false
+Nifty 50 Index Fund,EQUITY,12000000,false
+Large Cap Mutual Funds,EQUITY,8000000,false
+Direct Stocks,EQUITY,2000000,false
+EPF,DEBT,6000000,false
+PPF,DEBT,2000000,false
+Fixed Deposits,DEBT,5000000,false
+Primary Residence,REAL_ESTATE,20000000,false
+Rental Property,REAL_ESTATE,15000000,false
+Gold,GOLD,4000000,false
+Savings Account,CASH,1000000,false
+Home Loan,OTHER,3000000,true
