@@ -14,6 +14,10 @@ public class Main {
             List<Asset> assets = reader.read(csvFile);
             Portfolio portfolio = new Portfolio(assets);
             portfolio.printReport();
+
+            // further analysis
+            Analyser analyser = new Analyser(assets);
+            analyser.printAsserts();
         } catch (Exception exception) {
             System.err.println("Unable to generate financial report: "
                     + exception.getMessage());
