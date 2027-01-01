@@ -1,0 +1,4 @@
+id,title,description,status,priority,createdAt,updatedAt
+"1","Learn Java Streams","Practice map and filter","TODO","HIGH","2027-01-01T10:00","2027-01-01T10:00"
+"2","Complete Kafka POC","Implement retry topics","DONE","MEDIUM","2027-01-01T10:10","2027-01-01T11:00"
+"3","new task","","TODO","MEDIUM","2027-01-01T18:59:09.749146300","2027-01-01T18:59:09.749146300"
